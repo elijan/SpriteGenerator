@@ -1,0 +1,6 @@
+.venv/
+.idea/
+outputs/
+.env
+frontend/node_modules
+assets
